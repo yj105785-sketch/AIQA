@@ -23,3 +23,5 @@ out/
 # Local runtime files
 *.pid
 *.tmp
+*-request.json
+*-response.json
